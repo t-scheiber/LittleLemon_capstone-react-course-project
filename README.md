@@ -6,10 +6,10 @@ A single-page React site for a Mediterranean restaurant, written in TypeScript a
 ## Stack
 
 - React 19.3 and React Router 7.18 (`react-router-dom`), with `react-router-hash-link` for `#about` and `#menu` links
-- styled-components 6.6 for styles, with a theme in `src/styles/theme.ts`
+- styled-components 6.7 for styles, with a theme in `src/styles/theme.ts`
 - Formik 2.4 for form state and Yup 1.7 for validation
-- TypeScript 6.0 in strict mode, Vite 8.3 and `@vitejs/plugin-react` 6.3
-- Jest 30.5 with ts-jest and jsdom for tests, ESLint 10.14 for linting
+- TypeScript 6.0 in strict mode, Vite 8.4 and `@vitejs/plugin-react` 6.3
+- Jest 30.5 with ts-jest and jsdom for tests, ESLint 10.17 for linting
 
 ## Pages
 
