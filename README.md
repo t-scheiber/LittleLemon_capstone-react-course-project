@@ -6,10 +6,12 @@ A single-page React site for a Mediterranean restaurant, written in TypeScript a
 ## Stack
 
 - React 19.3 and React Router 7.18 (`react-router-dom`), with `react-router-hash-link` for `#about` and `#menu` links
-- styled-components 6.6 for styles, with a theme in `src/styles/theme.ts`
+- styled-components 6.7 for styles, with a theme in `src/styles/theme.ts`
 - Formik 2.4 for form state and Yup 1.7 for validation
-- TypeScript 6.0 in strict mode, Vite 8.3 and `@vitejs/plugin-react` 6.3
-- Jest 30.5 with ts-jest and jsdom for tests, ESLint 10.14 for linting
+- TypeScript 7.0 in strict mode, Vite 8.4 and `@vitejs/plugin-react` 6.3
+- Jest 30.5 with ts-jest and jsdom for tests, ESLint 10.17 for linting
+
+`package.json` installs two TypeScript packages. `@typescript/native` is TypeScript 7 and provides `tsc`, which `bun run build` uses for type-checking. `typescript` is an alias for `@typescript/typescript6`, because ts-jest and typescript-eslint need the TypeScript 6 compiler API, which TypeScript 7.0 does not ship.
 
 ## Pages
 
@@ -36,7 +38,7 @@ On submit, `submitAPI` in the same file returns `true` without a network request
 
 ## Run it locally
 
-The lockfile is `bun.lock`, so use Bun.
+The lockfile is `bun.lock`, so use Bun. Bun 1.4.2 wrote it. Bun 1.3.0 cannot read it and installs the `typescript` alias wrongly, which breaks the Jest run.
 
 ```bash
 bun install
